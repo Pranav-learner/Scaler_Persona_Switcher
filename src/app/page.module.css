@@ -1,0 +1,376 @@
+.mainWrapper {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  padding: 32px;
+  gap: 32px;
+  background-color: var(--bg-dark);
+}
+
+/* Sidebar Styling */
+.sidebar {
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+  justify-content: space-between;
+}
+
+.sidebarTop {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.logoArea {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.logoTitle {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.logoSubtitle {
+  font-size: 0.75rem;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+.personaList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.personaCard {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  padding: 16px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-align: left;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  width: 100%;
+}
+
+.personaCard:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.activePersonaCard {
+  background: rgba(255, 255, 255, 0.07) !important;
+  border-color: var(--theme-color) !important;
+  box-shadow: 0 0 25px -10px var(--theme-color);
+}
+
+.personaIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  background: rgba(255, 255, 255, 0.05);
+  flex-shrink: 0;
+}
+
+.activePersonaCard .personaIcon {
+  background: var(--theme-color);
+  color: #fff;
+}
+
+.personaInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.personaName {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #fff;
+}
+
+.personaRole {
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.sidebarBottom {
+  display: flex;
+  padding-top: 20px;
+}
+
+.userProfile {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Chat Content Area */
+.chatContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  border-radius: 40px;
+  overflow: hidden;
+  position: relative;
+  background: #0f172a;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  box-shadow: 0 20px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.chatHeader {
+  padding: 24px 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(15, 23, 42, 0.5);
+  backdrop-filter: blur(10px);
+}
+
+.chatHeaderInfo h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.statusIndicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.7rem;
+  color: #64748b;
+  margin-top: 4px;
+}
+
+.statusDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #10b981;
+}
+
+.chatMessages {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Welcome Screen */
+.welcomeScreen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.heroIcon {
+  font-size: 4rem;
+  position: relative;
+  animation: float 4s ease-in-out infinite;
+}
+
+.heroIcon::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80px;
+  height: 80px;
+  background: var(--theme-color);
+  filter: blur(40px);
+  opacity: 0.3;
+  z-index: -1;
+}
+
+.welcomeText h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  letter-spacing: -1px;
+}
+
+.welcomeText p {
+  color: #64748b;
+  font-size: 1.1rem;
+}
+
+.suggestionGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  max-width: 800px;
+}
+
+.suggestionBtn {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 18px 24px;
+  border-radius: 20px;
+  color: #94a3b8;
+  font-size: 0.9rem;
+  max-width: 250px;
+  text-align: center;
+}
+
+.suggestionBtn:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Input Area */
+.inputContainer {
+  padding: 40px;
+  background: transparent;
+}
+
+.inputWrapper {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 24px;
+  padding: 10px 12px 10px 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.3s ease;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.inputWrapper:focus-within {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #fff;
+  padding: 12px 0;
+  font-size: 1rem;
+  outline: none;
+}
+
+.input::placeholder {
+  color: #475569;
+}
+
+.sendButton {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.sendButton:not(:disabled):hover {
+  background: var(--theme-color);
+  transform: scale(1.05);
+}
+
+.sendButton:disabled {
+  opacity: 0.3;
+}
+
+/* Message Styles */
+.messageRow {
+  display: flex;
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.userRow { justify-content: flex-end; }
+.botRow { justify-content: flex-start; }
+
+.messageBubble {
+  max-width: 75%;
+  padding: 16px 24px;
+  border-radius: 20px;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.userBubble {
+  background: var(--theme-color);
+  color: #fff;
+}
+
+.botBubble {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  color: #e2e8f0;
+}
+
+/* Loading */
+.typing {
+  padding: 16px 24px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 20px;
+  display: flex;
+  gap: 4px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  background: #475569;
+  border-radius: 50%;
+  animation: bounce 1.4s infinite;
+}
+
+@media (max-width: 900px) {
+  .mainWrapper {
+    padding: 16px;
+    flex-direction: column;
+  }
+  
+  .sidebar {
+    width: 100%;
+    margin-bottom: 24px;
+  }
+
+  .personaList {
+    flex-direction: row;
+    overflow-x: auto;
+    padding-bottom: 12px;
+  }
+
+  .personaCard {
+    min-width: 180px;
+  }
+
+  .sidebarBottom {
+    display: none;
+  }
+}
+

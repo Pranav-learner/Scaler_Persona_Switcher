@@ -1,0 +1,99 @@
+/* [project]/src/app/globals.css [app-client] (css) */
+:root {
+  --bg-dark: #0b0d11;
+  --bg-chat: #111827;
+  --anshuman-primary: #818cf8;
+  --anshuman-secondary: #c084fc;
+  --abhimanyu-primary: #22d3ee;
+  --abhimanyu-secondary: #60a5fa;
+  --kshitij-primary: #fbbf24;
+  --kshitij-secondary: #f87171;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #475569;
+  --glass-bg: #111827b3;
+  --glass-border: #ffffff14;
+  --glass-shadow: 0 8px 32px 0 #00000080;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  background-image: radial-gradient(circle at 0 0, #6366f114 0%, #0000 40%), radial-gradient(circle at 100% 100%, #06b6d414 0%, #0000 40%);
+  height: 100vh;
+  font-family: Plus Jakarta Sans, sans-serif;
+  overflow: hidden;
+}
+
+h1, h2, h3 {
+  font-family: Outfit, sans-serif;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+  transition: all .3s cubic-bezier(.4, 0, .2, 1);
+}
+
+input {
+  font-family: inherit;
+}
+
+.glass {
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: none;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ffffff0d;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ffffff1a;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/*# sourceMappingURL=src_app_globals_css_0w3-wzy._.single.css.map*/
