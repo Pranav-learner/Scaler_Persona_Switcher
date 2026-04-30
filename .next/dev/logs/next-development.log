@@ -1,4 +1,2 @@
-{"timestamp":"00:00:01.800","source":"Server","level":"LOG","message":""}
-{"timestamp":"00:00:24.995","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
-{"timestamp":"00:00:48.106","source":"Server","level":"LOG","message":"✓ Compiled in 23ms"}
-{"timestamp":"00:02:00.952","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}
+{"timestamp":"00:00:00.490","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:01.403","source":"Browser","level":"INFO","message":"%cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold"}

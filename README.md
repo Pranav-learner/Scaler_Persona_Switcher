@@ -16,18 +16,10 @@ By utilizing rigorous system prompt engineering (including Few-Shot Learning, Ch
 
 ---
 
-## 📸 Screenshots
+## 📸 Screenshot
 
 <div align="center">
-  <table>
-    <tr>
-      <td><img src="./public/screenshot3.jpeg" alt="Anshuman Persona" width="400"/></td>
-      <td><img src="./public/screenshot1.jpeg" alt="Abhimanyu Persona" width="400"/></td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center"><img src="./public/screenshot2.jpeg" alt="Kshitij Persona" width="400"/></td>
-    </tr>
-  </table>
+  <img src="./public/main-screenshot.png" alt="MentorAI Dashboard" width="800"/>
 </div>
 
 ---
